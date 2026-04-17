@@ -9,6 +9,8 @@ import { AnimatedBackground } from '@/components/ui/AnimatedBackground';
 import { ArrowRight, Zap } from 'lucide-react';
 
 export function HeroSection() {
+  const portalUrl = 'https://apex-accelerator-portal.vercel.app/auth';
+
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -189,8 +191,7 @@ export function HeroSection() {
                 icon={<ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />}
                 iconPosition="right"
                 onClick={() => {
-                  const element = document.getElementById('how-it-works');
-                  element?.scrollIntoView({ behavior: 'smooth' });
+                  window.location.href = portalUrl;
                 }}
               >
                 Launch Your Portal
